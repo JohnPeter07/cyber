@@ -1,0 +1,12 @@
+{
+  "malware_unknown": {
+    "attack_type": "malware",
+    "source_ip": "unknown",
+    "incidents": [
+      "INC-20260130113521",
+      "INC-20260130113521",
+      "INC-20260130113521"
+    ],
+    "pattern_strength": 0.6000000000000001
+  }
+}

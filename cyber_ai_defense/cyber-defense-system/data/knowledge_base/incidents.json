@@ -1,0 +1,116 @@
+[
+  {
+    "incident_id": "INC-20260130113521",
+    "timestamp": "2026-01-30T11:35:21.451749",
+    "threat_id": "THR-20260130113521",
+    "attack_type": "malware",
+    "classification": "Malware Detection",
+    "severity": "critical",
+    "confidence": 1.0,
+    "source_ip": "unknown",
+    "mitre_attack": {
+      "tactic": "Execution",
+      "technique": "T1204 - User Execution",
+      "description": "Adversaries may rely upon specific actions by a user in order to gain execution"
+    },
+    "analysis": {
+      "summary": "Malicious software signature detected in system, indicating potential compromise or infection.",
+      "indicators": [
+        "Known malware signature match",
+        "Suspicious file behavior",
+        "Potential system compromise"
+      ],
+      "attack_vector": "Malware execution",
+      "potential_impact": "System compromise, data theft, lateral movement, persistence",
+      "reasoning": "Detection of malware signatures indicates active threat presence and requires immediate containment."
+    },
+    "recommendations": [
+      "Isolate affected system immediately",
+      "Perform full system scan",
+      "Analyze malware sample safely",
+      "Check for lateral movement",
+      "Restore from clean backup if necessary"
+    ],
+    "detection_data": null,
+    "status": "new",
+    "resolution": null,
+    "lessons_learned": [],
+    "stored_by": "knowledge_agent"
+  },
+  {
+    "incident_id": "INC-20260130113521",
+    "timestamp": "2026-01-30T11:35:21.465976",
+    "threat_id": "THR-20260130113521",
+    "attack_type": "malware",
+    "classification": "Malware Detection",
+    "severity": "critical",
+    "confidence": 1.0,
+    "source_ip": "unknown",
+    "mitre_attack": {
+      "tactic": "Execution",
+      "technique": "T1204 - User Execution",
+      "description": "Adversaries may rely upon specific actions by a user in order to gain execution"
+    },
+    "analysis": {
+      "summary": "Malicious software signature detected in system, indicating potential compromise or infection.",
+      "indicators": [
+        "Known malware signature match",
+        "Suspicious file behavior",
+        "Potential system compromise"
+      ],
+      "attack_vector": "Malware execution",
+      "potential_impact": "System compromise, data theft, lateral movement, persistence",
+      "reasoning": "Detection of malware signatures indicates active threat presence and requires immediate containment."
+    },
+    "recommendations": [
+      "Isolate affected system immediately",
+      "Perform full system scan",
+      "Analyze malware sample safely",
+      "Check for lateral movement",
+      "Restore from clean backup if necessary"
+    ],
+    "detection_data": null,
+    "status": "new",
+    "resolution": null,
+    "lessons_learned": [],
+    "stored_by": "knowledge_agent"
+  },
+  {
+    "incident_id": "INC-20260130113521",
+    "timestamp": "2026-01-30T11:35:21.649031",
+    "threat_id": "THR-20260130113521",
+    "attack_type": "malware",
+    "classification": "Malware Detection",
+    "severity": "critical",
+    "confidence": 1.0,
+    "source_ip": "unknown",
+    "mitre_attack": {
+      "tactic": "Execution",
+      "technique": "T1204 - User Execution",
+      "description": "Adversaries may rely upon specific actions by a user in order to gain execution"
+    },
+    "analysis": {
+      "summary": "Malicious software signature detected in system, indicating potential compromise or infection.",
+      "indicators": [
+        "Known malware signature match",
+        "Suspicious file behavior",
+        "Potential system compromise"
+      ],
+      "attack_vector": "Malware execution",
+      "potential_impact": "System compromise, data theft, lateral movement, persistence",
+      "reasoning": "Detection of malware signatures indicates active threat presence and requires immediate containment."
+    },
+    "recommendations": [
+      "Isolate affected system immediately",
+      "Perform full system scan",
+      "Analyze malware sample safely",
+      "Check for lateral movement",
+      "Restore from clean backup if necessary"
+    ],
+    "detection_data": null,
+    "status": "new",
+    "resolution": null,
+    "lessons_learned": [],
+    "stored_by": "knowledge_agent"
+  }
+]

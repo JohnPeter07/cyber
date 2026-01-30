@@ -1,0 +1,15 @@
+2024-01-30 11:00:15 sudo: hacker : TTY=pts/0 ; PWD=/home/hacker ; USER=root ; COMMAND=/bin/bash
+2024-01-30 11:00:20 sudo: hacker : TTY=pts/0 ; PWD=/home/hacker ; USER=root ; COMMAND=/usr/bin/whoami
+2024-01-30 11:00:25 sudo: hacker : TTY=pts/0 ; PWD=/home/hacker ; USER=root ; COMMAND=/bin/cat /etc/passwd
+2024-01-30 11:05:22 antivirus: Virus signature detected in file /tmp/malware.exe - Threat: Win32.Trojan.Generic
+2024-01-30 11:05:25 antivirus: Quarantine action taken for /tmp/malware.exe
+2024-01-30 11:10:30 system_monitor: Trojan activity detected in process explorer.exe PID:2456
+2024-01-30 11:10:35 system_monitor: Suspicious network connections from explorer.exe to 203.0.113.200:4444
+2024-01-30 11:15:40 audit: Unauthorized file access attempt: /etc/shadow by user=attacker
+2024-01-30 11:15:45 audit: Failed attempt to modify /etc/passwd by user=attacker
+2024-01-30 11:20:10 system_monitor: Backdoor detected: listening on port 31337
+2024-01-30 11:20:15 firewall: Blocking outbound connection to 203.0.113.200:4444
+2024-01-30 11:25:30 sudo: suspicious_user : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/bin/rm -rf /var/log/*
+2024-01-30 11:25:35 audit: Log deletion attempt blocked for user=suspicious_user
+2024-01-30 11:30:45 antivirus: Malware family identified: Emotet variant detected in /home/user/downloads/invoice.doc
+2024-01-30 11:35:20 system_monitor: Privilege escalation attempt via buffer overflow in /usr/bin/vulnerable_app

@@ -1,0 +1,18 @@
+{
+  "malware": {
+    "count": 3,
+    "severity_distribution": {
+      "critical": 3
+    },
+    "common_sources": {
+      "unknown": 3
+    },
+    "indicators": {
+      "Known malware signature match": 3,
+      "Suspicious file behavior": 3,
+      "Potential system compromise": 3
+    },
+    "first_seen": "2026-01-30T11:35:21.451749",
+    "last_seen": "2026-01-30T11:35:21.649031"
+  }
+}

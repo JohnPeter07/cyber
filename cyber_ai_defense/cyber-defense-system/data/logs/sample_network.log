@@ -1,0 +1,18 @@
+2024-01-30 10:25:30 firewall: Connection attempt to port 22 from 203.0.113.45 DENIED
+2024-01-30 10:25:31 firewall: Connection attempt to port 80 from 203.0.113.45 DENIED
+2024-01-30 10:25:32 firewall: Connection attempt to port 443 from 203.0.113.45 DENIED
+2024-01-30 10:25:33 firewall: Connection attempt to port 21 from 203.0.113.45 DENIED
+2024-01-30 10:25:34 firewall: Connection attempt to port 23 from 203.0.113.45 DENIED
+2024-01-30 10:25:35 firewall: Connection attempt to port 25 from 203.0.113.45 DENIED
+2024-01-30 10:25:36 firewall: Connection attempt to port 53 from 203.0.113.45 DENIED
+2024-01-30 10:25:37 firewall: Connection attempt to port 110 from 203.0.113.45 DENIED
+2024-01-30 10:25:38 firewall: Connection attempt to port 143 from 203.0.113.45 DENIED
+2024-01-30 10:25:39 firewall: Connection attempt to port 993 from 203.0.113.45 DENIED
+2024-01-30 10:30:00 traffic_monitor: Traffic spike detected: bytes=5000000 from 192.168.1.200
+2024-01-30 10:30:15 traffic_monitor: High bandwidth usage: bytes=8500000 from 192.168.1.200
+2024-01-30 10:35:20 firewall: Connection attempt to port 3389 from 198.51.100.30 DENIED
+2024-01-30 10:35:21 firewall: Connection attempt to port 135 from 198.51.100.30 DENIED
+2024-01-30 10:35:22 firewall: Connection attempt to port 139 from 198.51.100.30 DENIED
+2024-01-30 10:35:23 firewall: Connection attempt to port 445 from 198.51.100.30 DENIED
+2024-01-30 10:40:10 traffic_monitor: DDoS pattern detected: bytes=15000000 from 203.0.113.100
+2024-01-30 10:45:30 firewall: Port scan detected from 198.51.100.50 targeting ports 1-1000
